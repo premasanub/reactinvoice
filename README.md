@@ -202,7 +202,7 @@ The project can be deployed using platforms such as:
 For Vercel:
 
 ```bash
-npm run build
+npm run build .
 ```
 
 Then connect the GitHub repository to Vercel and deploy.
