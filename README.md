@@ -215,5 +215,5 @@ Then connect the GitHub repository to Vercel and deploy.
 
 This project is created for learning and demonstration purposes.
 ## Deployment Link:
-                  https://rococo-duckanoo-edfa93.netlify.app/invoice-page
+                  https://reactinvoice-ten.vercel.app/invoice-page
 
