@@ -209,7 +209,7 @@ Then connect the GitHub repository to Vercel and deploy.
 
 ## 👨‍💻 Author
 
-**Kezia K**
+**Prema. K**
 
 ## 📄 License
 
